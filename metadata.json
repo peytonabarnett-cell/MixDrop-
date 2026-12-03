@@ -1,0 +1,6 @@
+{
+  "name": "MixDrop",
+  "description": "Upload any two audio or video files, blend them into a seamless mashup with real-time preview, and export the final audio directly to your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
